@@ -1,0 +1,32 @@
+[
+  {
+    "content": "[setup-1] Init project: pyproject.toml, fetch & save CSV data locally",
+    "id": "1",
+    "status": "completed"
+  },
+  {
+    "content": "[data-2] Build data pipeline: load CSV, compute derived scores (elite_lift, partisan_lean, bipartisan_score, SJT tier, persuasion frame)",
+    "id": "2",
+    "status": "completed"
+  },
+  {
+    "content": "[ui-3] Build Streamlit app: sidebar campaign setup + Tab 1 Influence Map scatter",
+    "id": "3",
+    "status": "completed"
+  },
+  {
+    "content": "[ui-4] Build Tab 2: ranked target list with persuasion rationale cards",
+    "id": "4",
+    "status": "completed"
+  },
+  {
+    "content": "[ui-5] Build Tab 3: Persuasion Brief summary + CSV export",
+    "id": "5",
+    "status": "completed"
+  },
+  {
+    "content": "[ops-6] Write start.sh, run app, verify it works",
+    "id": "6",
+    "status": "completed"
+  }
+]
